@@ -1,12 +1,20 @@
-# About Me:
-Hi there! I'm Zain Yousef, a passionate Cloud Engineer and Full-Stack Developer with a love for building innovative solutions and exploring emerging technologies. I enjoy working on projects that challenge me to grow, especially in cloud computing, security, and web development.<br> - Currently learning: Web application security testing, React, Node.js and MongoDB<br> - Favorite tech stack: React, Node.js, Express, MongoDB, MySQL, and Google Cloud Platform<br> - Certifications: Google Cloud Associate Cloud Engineer | Professional Cloud Architect<br> - How to reach me: You can find me on Facebook, Twitter (X), or LinkedIn. I’m always around and happy to connect!<br> - My Articles: I write articles on my LinkedIn and my [personal blog platfrom](https://www.zainyousef.app/blogs) every now and then to share insights, tutorials, and lessons learned on cloud architecture, full-stack development, and cybersecurity.
+# Zain Yousef
+### Cloud Engineer & Full-Stack Developer
 
+I am a Cloud Engineer and Full-Stack Developer specializing in scalable cloud architectures, secure web applications, and end-to-end software development. I am driven by the challenge of engineering resilient systems and continuously advancing my technical expertise across cloud computing, cybersecurity, and modern web frameworks.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/X.Twiixx.1) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/x_twiixx) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/zain-yousef) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/twiixx_x) 
+* **Current Focus:** Expanding expertise in web application security testing alongside advanced implementations of React, Node.js, and MongoDB.
+* **Core Technology Stack:** React, Node.js, Express, MongoDB, MySQL, and Google Cloud Platform (GCP).
+* **Certifications:** Google Cloud Certified Professional Cloud Architect | Google Cloud Associate Cloud Engineer.
+* **Technical Writing:** I author comprehensive articles on my [personal platform](https://www.zainyousef.app/blogs) and LinkedIn, sharing architectural insights, development tutorials, and best practices in cybersecurity.
+* **Contact:** Professional inquiries and networking opportunities are welcome. Connect with me via LinkedIn or X.
 
-# 💻 Tech Stack:
-Languages & Frameworks
+## 🌐 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zain-yousef) [![X](https://img.shields.io/badge/X-black.svg?style=flat-square&logo=X&logoColor=white)](https://x.com/twiixx_x) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat-square&logo=Facebook&logoColor=white)](https://facebook.com/X.Twiixx.1) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/x_twiixx) 
+
+## 💻 Technical Arsenal
+
+### Languages & Frameworks
 <p align="left">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -22,14 +30,14 @@ Languages & Frameworks
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-Databases
+### Databases
 <p align="left">
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
 </p>
 
-Tools & Platforms
+### Tools & Platforms
 <p align="left">
 <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -43,11 +51,10 @@ Tools & Platforms
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chart.js&logoColor=white" alt="Chart.js" />
 </p>
 
-Design & Prototyping
+### Design & Prototyping
 <p align="left">
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
 <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobe-illustrator&logoColor=white" alt="Adobe Illustrator" />
 <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white" alt="Adobe Photoshop" />
 </p>
-
